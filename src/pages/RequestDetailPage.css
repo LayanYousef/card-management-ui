@@ -1,0 +1,244 @@
+.detail-page {
+    background-image: url("../images/Shapes_page-0001.jpg");
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    direction: rtl;
+    font-family: 'Arial', sans-serif;
+}
+
+.detail-navbar {
+    background-color: white;
+    color: #52565e;
+    border: 1px solid #c79b2a;
+    border-radius: 6px;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.navbar-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.navbar-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    font-weight: bold;
+    color: #52565e;
+    margin: 0;
+}
+
+.back-button {
+    background-color: #066d66;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.back-button:hover { background-color: #c79b2a; }
+
+.detail-container {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 24px;
+}
+
+.detail-part {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.detail-part h2 {
+    margin: 0 0 20px 0;
+    color: #1a1a2e;
+    font-size: 18px;
+    border-bottom: 2px solid #c79b2a;
+    padding-bottom: 10px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-label {
+    font-size: 12px;
+    color: #999;
+    font-weight: bold;
+}
+
+.detail-value {
+    font-size: 15px;
+    color: #333;
+}
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.actions-table th {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 10px 12px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.actions-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+    color: #333;
+}
+
+.actions-table tr:hover { background-color: #f9f9f9; }
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.approve-button {
+    background-color: #066d66;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.approve-button:hover    { background-color: #c79b2a; }
+.approve-button:disabled { background-color: #aaa; cursor: not-allowed; }
+
+.reject-button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.reject-button:hover    { background-color: #c0392b; }
+.reject-button:disabled { background-color: #aaa; cursor: not-allowed; }
+
+.cancel-button {
+    background-color: #95a5a6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.cancel-button:hover { background-color: #7f8c8d; }
+
+.modal-class {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: white;
+    border-radius: 10px;
+    padding: 32px;
+    width: 400px;
+    direction: rtl;
+}
+
+.modal h3 {
+    margin: 0 0 16px 0;
+    color: #1a1a2e;
+    font-size: 18px;
+}
+
+.modal p {
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.reject-text {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    direction: rtl;
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.reject-text:focus {
+    outline: none;
+    border-color: #c79b2a;
+}
+
+.error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+.success-msg {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.loading, .error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+    color: #666;
+}
+
+.error-page { color: #e74c3c; }

@@ -1,0 +1,107 @@
+.home-page {
+    background-image: url("../images/Shapes_page-0001.jpg");
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    direction: rtl;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    background-color: white;
+    color: #52565e;
+    border: 1px solid #c79b2a;
+    border-radius: 6px;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.navbar-logo{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.navbar h2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 20px;
+    font-weight: bold;
+    color: #52565e;
+    margin: 0;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar-user span {
+    font-size: 14px;
+}
+
+.logout-button {
+    background-color: #066d66;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-button:hover {
+    background-color: #c0392b;
+}
+
+.home-content {
+    padding: 32px;
+}
+
+.home-content h3 {
+    font-size: 22px;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+
+.home-content p {
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.card h4 {
+    margin: 0 0 8px 0;
+    color: #1a1a2e;
+    font-size: 16px;
+}
+
+.card p {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+}
